@@ -1,6 +1,14 @@
+<<<<<<< HEAD
 numpy>=1.24
 pandas>=2.0
 matplotlib>=3.7
 seaborn>=0.13
 jupyter>=1.0
+=======
+numpy>=1.24
+pandas>=2.0
+matplotlib>=3.7
+seaborn>=0.13
+jupyter>=1.0
+>>>>>>> 7660fbf77eac7f3fc5e34e6aa519fb6804031481
 ipykernel>=6.25
