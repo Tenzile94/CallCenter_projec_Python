@@ -7,13 +7,8 @@ Exploratory data analysis of 911 emergency call records using Python, Pandas, Ma
 ```text
 911-call-center-analysis/
 ├── data/
-│   └── README.md
-├── notebooks/
-│   └── 911_call_center_analysis.ipynb
-├── reports/
-│   └── figures/
-│       └── README.md
-├── .gitignore
+│   └── 911.csv
+├── 911_call_center_analysis.ipynb
 ├── requirements.txt
 └── README.md
 ```
